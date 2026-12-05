@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RuralReach AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside>
+        <h2>🌱 RuralReach AI</h2>
+        <p>Community Assistant</p>
+
+        <nav>
+            <button data-view="home">Dashboard</button>
+            <button data-view="chat">AI Assistant</button>
+            <button data-module="government">Government Schemes</button>
+            <button data-module="agriculture">Agriculture</button>
+            <button data-module="education">Education</button>
+            <button data-module="healthcare">Healthcare</button>
+            <button data-module="employment">Employment</button>
+            <button data-view="document">Documents</button>
+            <button data-view="nearby">Nearby Services</button>
+        </nav>
+    </aside>
+
+    <main>
+
+        <header>
+            <h1 id="page-title">Welcome to RuralReach AI</h1>
+
+            <select id="language">
+                <option value="en">English</option>
+                <option value="ta">Tamil</option>
+            </select>
+        </header>
+
+        <section id="home" class="view">
+
+            <div class="hero">
+                <h2>Bridging Rural Lives with Artificial Intelligence.</h2>
+                <p>
+                    Your digital assistant for rural community services.
+                </p>
+                <button data-view="chat">Start Chatting</button>
+            </div>
+
+            <h2>Explore Services</h2>
+
+            <div class="cards">
+                <button data-module="government">
+                    Government Schemes
+                </button>
+
+                <button data-module="agriculture">
+                    Agriculture
+                </button>
+
+                <button data-module="education">
+                    Education
+                </button>
+
+                <button data-module="healthcare">
+                    Healthcare
+                </button>
+
+                <button data-module="employment">
+                    Employment
+                </button>
+
+                <button data-view="document">
+                    Document Assistant
+                </button>
+
+                <button data-view="nearby">
+                    Nearby Services
+                </button>
+
+                <button data-view="chat">
+                    AI Assistant
+                </button>
+            </div>
+        </section>
+
+        <section id="chat" class="view hidden">
+            <div class="panel">
+                <h2>RuralReach AI Assistant</h2>
+
+                <select id="module">
+                    <option value="general">General</option>
+                    <option value="government">Government</option>
+                    <option value="agriculture">Agriculture</option>
+                    <option value="education">Education</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="employment">Employment</option>
+                </select>
+
+                <div id="messages" class="messages">
+                    <p>Hello! How can I help you?</p>
+                </div>
+
+                <form id="chat-form">
+                    <button type="button" id="voice">🎙</button>
+                    <input id="question"
+                           placeholder="Ask your question..."
+                           required>
+                    <button type="submit">Send</button>
+                </form>
+
+                <p id="voice-status"></p>
+            </div>
+        </section>
+
+        <section id="module-view" class="view hidden">
+            <div class="panel">
+                <h2 id="module-title"></h2>
+                <p id="module-desc"></p>
+                <button id="ask-module">Ask Assistant</button>
+            </div>
+        </section>
+
+        <section id="document" class="view hidden">
+            <div class="panel">
+                <h2>Document Assistant</h2>
+
+                <form id="doc-form">
+                    <input type="file"
+                           id="doc-file"
+                           accept=".pdf,.txt"
+                           required>
+
+                    <button type="submit">Upload Document</button>
+                </form>
+
+                <pre id="doc-result"></pre>
+            </div>
+        </section>
+
+        <section id="nearby" class="view hidden">
+            <div class="panel">
+                <h2>Nearby Services</h2>
+
+                <form id="map-form">
+                    <input id="place"
+                           placeholder="Enter your village or town"
+                           required>
+
+                    <select id="service">
+                        <option>hospital</option>
+                        <option>government office</option>
+                        <option>pharmacy</option>
+                        <option>agricultural service</option>
+                    </select>
+
+                    <button type="submit">Find Services</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
