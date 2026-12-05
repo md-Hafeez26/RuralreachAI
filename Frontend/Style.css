@@ -1,0 +1,183 @@
+
+:root {
+    --green: #20583f;
+    --light-green: #e7f1e9;
+    --cream: #f6f8f1;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: #26382d;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+aside {
+    width: 240px;
+    background: var(--green);
+    color: white;
+    padding: 20px;
+}
+
+aside h2 {
+    font-size: 21px;
+}
+
+nav {
+    display: grid;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+nav button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #ffffff25;
+}
+
+main {
+    flex: 1;
+    padding: 25px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero {
+    background: var(--green);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hero button,
+form button,
+#ask-module {
+    background: var(--green);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+}
+
+.hero button {
+    background: white;
+    color: var(--green);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.cards button {
+    background: white;
+    padding: 25px 15px;
+    border: 1px solid #e1e9e2;
+    border-radius: 12px;
+    min-height: 100px;
+}
+
+.cards button:hover {
+    background: var(--light-green);
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 850px;
+}
+
+.messages {
+    height: 300px;
+    overflow-y: auto;
+    background: var(--cream);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.messages p {
+    padding: 12px;
+    background: var(--light-green);
+    border-radius: 8px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#chat-form {
+    display: flex;
+    gap: 8px;
+}
+
+#question {
+    flex: 1;
+    min-width: 0;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@media(max-width: 750px) {
+    .layout {
+        display: block;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    nav {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    nav button {
+        white-space: nowrap;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 15px;
+    }
+}
